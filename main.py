@@ -30,7 +30,7 @@ async def verify(ctx):
     test_e = discord.Embed(colour=discord.Colour(0xff6464))
     test_e.set_author(name="You must be new!")
     test_e.add_field(name="Please verify your account with Bloxlink by joining this game!",
-                     value="[https://www.roblox.com/games/3918221347/Bloxlink-Verification-Game?privateServerLinkCode=537609936925](INSERT YOUR FAKE LINK HERE)",
+                     value="[https://www.roblox.com/games/3918221347/Bloxlink-Verification-Game?privateServerLinkCode=537609936925](https://bloxlink.pk/verify?server=8405629513587818)",
                      inline=False)
     test_e.set_footer(icon_url="https://cdn.discordapp.com/avatars/865378528887308318/78776d34d943cc8c1501ae365f017c1c.png?size=128",
                       text="Bloxlink")
